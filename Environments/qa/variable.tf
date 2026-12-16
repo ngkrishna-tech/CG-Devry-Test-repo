@@ -1,9 +1,14 @@
-variable "vm_name" {}
+variable "project_id" {
+  type = string
+}
 
-variable "machine_type" {}
+variable "region" {
+  type = string
+}
 
-variable "zone" {}
-
-variable "project_id" {}
-
-variable "region" {}
+variable "vms" {
+  type = map(object({
+    machine_type = string
+    zone         = string
+  }))
+}

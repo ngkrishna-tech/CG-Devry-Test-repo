@@ -9,3 +9,7 @@ variable "machine_type" {
 variable "zone" {
   type = string
 }
+
+variable "project_id" {
+  type = string
+}

@@ -2,8 +2,8 @@ project_id = "devry-qa"
 region     = "us-central1"
 
 vms = {
-  "devry-vm-1" = {
-    machine_type = "e2-micro"
+  "devry-vm-11" = {
+    machine_type = "e2-mi
     zone         = "us-central1-a"
   }
 

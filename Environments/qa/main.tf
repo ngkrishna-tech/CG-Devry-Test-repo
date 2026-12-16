@@ -1,7 +1,9 @@
 module "compute" {
-  source = "../../modules/compute"
+  source   = "../../Modules/compute"
+  for_each = var.vms
 
-  vm_name      = var.vm_name
-  machine_type = var.machine_type
-  zone         = var.zone
+  vm_name      = each.key
+  machine_type = each.value.machine_type
+  zone         = each.value.zone
+  project_id   = var.project_id
 }
